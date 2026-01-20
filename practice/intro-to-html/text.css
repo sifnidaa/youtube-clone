@@ -1,0 +1,53 @@
+p{
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.video-title  {
+    font-weight: bold;
+    font-size: 18px;
+    width: 300px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+.video-stats{
+    font-size: 15px;
+    color: rgb(96, 96, 96);
+    line-height: 5px;
+    margin-bottom: 20px;
+}
+.video-author{
+    color: rgb(80, 80, 80);
+    font-size: 15px;
+    margin-bottom: 22px;
+}
+.video-author::after{
+    content: "✓";
+    color: rgb(65, 64, 64);
+    font-weight: bold;
+}
+.video-description{
+    font-size: 15px;
+    color:rgb(80, 80, 80);
+    width: 290px;
+    line-height: 22px;
+    margin-bottom: 100px;
+}
+.apple-text {
+    margin-bottom: 50px;
+    font-size: 15px;
+    background-color: rgb(227, 65, 64);
+    color: white;
+    text-align: center;
+    padding-top: 19px;
+    padding-bottom: 19px;
+}
+.shop-link{
+    cursor: pointer;
+}
+.shop-link:hover{
+    text-decoration: underline;
+}

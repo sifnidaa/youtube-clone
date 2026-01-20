@@ -1,0 +1,84 @@
+body{
+    padding-bottom: 1000px;
+}
+.div-1{
+    background-color: lightblue;
+}
+.div-2{
+    background-color: lightpink;
+}
+.divs{
+    display: flex;
+    flex-direction: row;
+    margin: 30px;
+    margin-left: 0px;
+    margin-top: 0px;
+}
+.div-3{
+    background-color: lightblue;
+    width: 100px;
+}
+.div-4{
+    background-color: lightpink;
+    flex: 1;
+}
+.divs{
+    display: flex;
+    flex-direction: row;
+    margin: 30px;
+    margin-left: 0px;
+    margin-top: 0px;
+    margin-right: 0px;
+}
+.div-5{
+    background-color: lightpink;
+    width: 100px;
+}
+.div-6{
+    background-color: lightblue;
+    flex: 1;
+}
+.div-7{
+    background-color: lightblue;
+    flex: 2;
+}
+.div-8{
+    background-color: lightpink;
+    width: 100px;
+}
+.div-9{
+    background-color: lightblue;
+    width: 100px;
+}
+.div-10{
+    background-color: lightpink;
+    width:100px;
+}
+.box{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 30px;
+    margin-left: 0px;
+    height: 70px;
+    border: 1px solid gray
+}
+.boo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-left: 0px;
+    height: 70px;
+    border: 1px solid gray
+}
+.bo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    margin-left: 0px;
+    height: 70px;
+    border: 1px solid gray
+}

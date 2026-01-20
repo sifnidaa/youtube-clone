@@ -1,0 +1,62 @@
+body{
+    padding-bottom: 1000px;
+}
+.divv{
+    display: grid;
+    grid-template-columns: 100px 100px;
+}
+.divo{
+   background-color: lightblue;
+}
+.divi{
+    background-color: rgb(255, 214, 214);
+}
+.divvv{
+    display: grid;
+    grid-template-columns: 100px 100px 200px;
+    margin-top: 30px;
+}
+.divoo{
+   background-color: lightblue;
+}
+.divii{
+    background-color: rgb(255, 214, 214);
+}
+.divvvv{
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    margin-top: 30px;
+}
+.divooo{
+   background-color: lightblue;
+}
+.diviii{
+    background-color: rgb(255, 214, 214);
+}
+.divvvvv{
+    display: grid;
+    grid-template-columns: 100px 1fr 2fr;
+    margin-top: 30px;
+}
+.divoooo{
+   background-color: lightblue;
+}
+.diviiii{
+    background-color: rgb(255, 214, 214);
+}
+.divvvvvv{
+    display: grid;
+    height: 200px;
+    grid-template-columns: 1fr 1fr 1fr ;
+    margin-top: 30px;
+    column-gap: 20px;
+    row-gap: 40px;
+}
+.divooooo{
+   background-color: lightblue;
+   height: 200px;
+}
+.diviiiii{
+    background-color: rgb(255, 214, 214);
+    height: 200px;
+}
